@@ -12,3 +12,6 @@
 ```
 
 - The head element appears before the body element and contains information **about the webpage**.
+- The `p` tag is used for paragraphs. You can emphasize text in a paragraph using `em` and `strong` tags (note that they are not "just" same as italics and bold).
+- There are `h1, h2, ..., h5` tags for headings from strong to the least strength (i.e `h1` being the strongest). In general `h1` tag is used only once whereas the other can be used multiple times
+-
