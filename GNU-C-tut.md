@@ -96,3 +96,40 @@
     ```
 
 ---
+
+## Chapter-3
+
+1. **What is a block?**
+
+    ```
+    A block in C is enclosed using { and } braces. These blocks include 
+    declarations, statements and other complex commands
+    ```
+
+2. **Does a C program start at the beginning? Where is the beginning?**
+
+    ```
+    Every C program should have a main function, this is the starting point.
+    ```
+
+3. **What happens when a program comes to a ‘}’ character? What does this character signify?**
+
+    ```
+    It means that we have completed writing a block or function.
+    ```
+
+4. **What vital piece of punctuation goes at the end of every simple C statement?**
+
+    ```
+    Semicolon goes at the end of every simple C statement, this is to
+    indicate compiler that we have ended our statement and everything
+    next is a new statement.
+    ```
+
+5. **What happens if a comment is not ended?**
+
+    ```
+    We get a compile time error say 'unterminated comment'
+    ```
+
+---
