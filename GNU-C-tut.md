@@ -133,3 +133,51 @@
     ```
 
 ---
+
+## Chapter 4
+
+1. **Write a function that takes two values a and b, then returns the value of a * b**
+
+    ```c
+    int multiply (int a, int b)
+    {
+        int result;
+
+        result = a * b;
+        return result;
+    }
+    ```
+
+2. **Is there anything wrong with a function that returns no value?**
+
+    ```
+    No, if a function does some independent work without returning any value
+    then there is nothing wrong with it.
+
+    Some examples including initializing a data-structure, cleaning a
+    data-structure, these do not require any return values
+    ```
+
+3. **What happens if a function returns a value but you do not assign that value to anything?**
+
+    ```
+    If we do not require the value returned by a function then there is no problem,
+    else the returned value is lost.
+    ```
+
+4. **What happens if a variable is assigned the result of a function, but the function does not return a value?**
+
+    ```
+    This is not advised as the variable can contain garbage value, the compiler
+    warns you when you compile it.
+    ```
+
+5. **How can you make a program terminate, anywhere in the program?**
+
+    ```
+    You can use the function exit with a specified exit codes, usually 0
+    means that your program ran without any errors.
+    ```
+
+---
+
