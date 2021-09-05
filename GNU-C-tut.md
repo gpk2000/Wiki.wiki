@@ -181,3 +181,76 @@
 
 ---
 
+## Chapter-5
+
+1. **What is an identifier?**
+
+    ```
+    An identifier is used to uniquely identify a variable
+    ```
+
+2. **Which of the following are valid C variable names?**
+
+    ```
+    1. Ralph23          - valid
+    2. 80shillings      - invalid begins with a number
+    3. mission_control  - valid
+    4. A%               - invalid contains non alphanumeric character
+    5. A$               - invalid contains non alphanumeric character
+    6. _off             - valid
+    ```
+
+3. **Write a statement to declare two integers called start_temperature and end_temperature.**
+
+    ```c
+    int start_temperature;
+    int end_temperature
+    ```
+
+4. **What is the difference between the types float and double?**
+
+    ```
+    Both types store decimal values, but the main difference between
+    them is the precision. Double type variables have larger precision
+    than float type variables
+    ```
+
+5. **What is the difference between the types int and unsigned int?** 
+
+    ```
+    Normally when we declare the type as int it is signed int, which
+    means it hold both negative, zero and positive values in some defined
+    range. Whereas in unsigned int the values are strictly non-negative.
+    ```
+
+6. **Write a statement that assigns the value 1066 to the integer variable norman.**
+
+    ```c
+    int norman = 1066;
+    ```
+
+7. **What data type do C functions return by default?**
+
+    ```
+    Integer(int)
+    ```
+
+8. **You must declare the data type a function returns at two places in a program. Where?**
+
+    ```
+    Unclear question??????
+    ```
+
+9. **Write a statement, using the cast operator, to print out the integer part of the number 23.1256.**
+
+    ```c
+    printf("%d", (int) 23.1256);
+    ```
+
+10. **Is it possible to have an automatic global variable?**
+
+    ```
+    No, global variables should be either declared static or extern
+    ```
+
+---
