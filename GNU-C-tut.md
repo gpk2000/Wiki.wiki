@@ -302,3 +302,26 @@
     }
     ```
 
+---
+
+## Chapter-7
+
+1. **What is an operand?**
+
+    ```
+    Operand are the values that are used together with operator to
+    output some result
+    ```
+
+2. **Write a short statement that assigns the remainder of 5 divided by 2 to a variable called remainder and prints it out.**
+
+    ```c
+    int remainder = 5 % 2;
+    printf("%d", remainder);
+    ```
+
+3. **Write a statement that subtracts -5 from 10.**
+
+    ```c
+    int result = -5 - 10;
+    ```
