@@ -254,3 +254,51 @@
     ```
 
 ---
+
+## Chapter-6
+
+1. **What is a global variable?**
+
+    ```
+    A global variable is declared outside of main and any other function,
+    these variables can be accessed anywhere in the program
+    ```
+
+2. **What is a local variable?**
+   
+    ```
+    A local variable is declared inside a block i.e { and }, these variables
+    are only visible to the block and you can't access them outside of such
+    block.
+    ```
+
+3. **Do parameters spoil functions by leaking the variables into other functions?**
+
+    ```
+    the what?
+    ```
+
+4. **Write a program gnoahs_park that declares 4 variables. Two global integer variables called num_gnus and num_gnats, and two local floating point variables within the function main, called avg_gnu_mass, and avg_gnat_mass. Then add another function called calculate_park_biomass, and pass avg_gnu_mass and avg_gnat_mass to it. How many different storage spaces are used when this program runs? (Hint: are avg_gnu_mass and avg_gnat_mass and their copies the same?)**
+
+    ```c
+    #include <stdio.h>
+
+    // 2 global variables here
+    int num_gnus;
+    int num_gnats;
+
+    void calculate_park_biomass (float avg_gnu_mass, float_avg_gnat_mass)
+    {
+        // 2 local variables here
+    }
+
+    int main() 
+    {
+        // 2 local variables here
+        float avg_gnu_mass;
+        float avg_gnat_mass;
+
+        calculate_park_biomass (avg_gnu_mass, avg_gnat_mass);
+    }
+    ```
+
