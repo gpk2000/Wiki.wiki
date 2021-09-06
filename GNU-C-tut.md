@@ -496,3 +496,28 @@
         return 0;
     }
     ```
+
+---
+
+## Chapter-12
+
+1. **Define a macro called BIRTHDAY which equals the day of the month upon which your birthday falls.**
+
+    ```
+    #define BIRTHDAY "XX-XX-XXXX"
+    ```
+
+2. **Write an instruction to the preprocessor to include the math library ‘math.h’.**
+
+    ```
+    #include <math.h>
+    ```
+
+3. **A macro is always a number. True or false?**
+
+    ```
+    No, a macro can be a string or a float or an integer.
+    ```
+
+---
+
