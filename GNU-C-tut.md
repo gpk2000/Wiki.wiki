@@ -408,7 +408,7 @@
 
 ## Chapter-10
 
-<img src="https://discordapp.com/assets/19581aca5d78feac3a180971f24d399b.svg" width=30 height=30>
+<img src="https://discordapp.com/assets/19581aca5d78feac3a180971f24d399b.svg" width=100 height=100>
 
 ---
 
