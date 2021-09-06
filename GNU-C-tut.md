@@ -408,7 +408,7 @@
 
 ## Chapter-10
 
-😒
+![](https://discordapp.com/assets/19581aca5d78feac3a180971f24d399b.svg)
 
 ---
 
