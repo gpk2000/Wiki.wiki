@@ -397,7 +397,7 @@
     double *y = (double *) x;
     ```
 
-5. **Why is it incorrect to write float *number = 2.65;?**
+5. **Why is it incorrect to write float `*number = 2.65;`?**
 
     ```
     We are declaring number to be a floating variable pointer, and it points to
