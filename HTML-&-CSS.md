@@ -17,4 +17,4 @@
 - The `ul` and `ol` tags represent unordered and ordered list respectively.
 - An anchor tag `a` is used to define a link, but you also need to define the destination of that link.
 - The `img` tag is used to put an image in HTML document, the `alt` attribute is the alternative description. This is an accessibility consideration, providing meaningful image for users who are unable to view the image.
-- forms are used to collect data inputted by the user. The basic tags used in HTML of forms are `form, input, textarea, select, option`. 
+- forms are used to collect data inputted by the user. The basic tags used in HTML of forms are `form, input, textarea, select, option`.

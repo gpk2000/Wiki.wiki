@@ -367,3 +367,42 @@
     ```
 
 ---
+
+## Chapter-9
+
+1. **What is a pointer?**
+
+    ```
+    A pointer is a variable that point to some data, that is they hold
+    memory address of the data
+    ```
+
+2. **How is a variable declared to be a pointer?**
+
+    ```
+    by prepending the variable name with a *
+    ex: int *x
+    ```
+
+3. **What data types can pointers point to?**
+
+    ```
+    Pointers can point to any data type
+    ```
+
+4. **Write a statement which converts a pointer to an integer into a pointer to a double type.**
+
+    ```
+    int *x;
+    double *y = (double *) x;
+    ```
+
+5. **Why is it incorrect to write float *number = 2.65;?**
+
+    ```
+    We are declaring number to be a floating variable pointer, and it points to
+    any address that contains 2.65.
+    ```
+
+---
+
