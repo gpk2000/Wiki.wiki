@@ -412,3 +412,87 @@
 
 ---
 
+## Chapter-11
+
+1. **How many kinds of loop does C offer, and what are they?**
+
+    ```
+    C offers three kind of loops
+
+    for
+    while
+    do-while
+    ```
+
+2. **When is the condition tested in each of the loops?**
+
+    ```
+    After executing the while code between the block once the 
+    condition is tested again
+    ```
+
+3. **Which of the loops is always executed at least once?**
+
+    ```
+    The do while loop is guarenteed to be executed atleast once
+    ```
+
+4. **Write a program that copies all input to output line by line.**
+
+    ```c
+    #include <stdio.h>
+
+    int main() 
+    {
+        char input[100];
+        while (scanf("%s", input) != EOF) {
+            printf("%s\n", input);
+        }
+        
+        return 0;
+    }
+    ```
+
+5. **Write a program to get 10 numbers from the user and add them together.**
+
+    ```c
+    #include <stdio.h>
+
+    int main() 
+    {
+        int total_sum = 0;
+        for (int i = 0; i < 10; i++) {
+            int num;
+            scanf("%d", &num);
+            
+            total_sum += num;
+        }
+        
+        printf("%d\n", total_sum);
+        return 0;
+    }
+    ```
+
+6. **Rewrite the nested loops example to print a square with while loops instead of for loops.**
+
+    ```c
+    #include <stdio.h>
+
+    #define SIZE 5
+
+    int main() 
+    {
+        int i = 0;
+        while (i < SIZE) {
+            int j = 0;
+            while (j < SIZE) {
+                printf("%c", '*');
+                j += 1;
+            }
+            printf("\n");
+            i += 1;
+        }
+        
+        return 0;
+    }
+    ```
