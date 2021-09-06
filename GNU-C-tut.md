@@ -325,3 +325,45 @@
     ```c
     int result = -5 - 10;
     ```
+
+---
+
+## Chapter-8
+
+1. **What is the difference between a value parameter and a variable parameter?**
+
+    ```
+    A value parameter is just a literal being passed into the function, whereas
+    a variable parameter is passing a variable declared earlier into the function
+    ```
+
+2. **What is the difference between a formal parameter and an actual parameter?**
+
+    ```
+    Formal parameters are the parameters names defined in the function signature
+    whereas actual parameter are the values passed into the function when it is
+    called.
+    ```
+
+3. **What does passing by reference let you do that passing by value doesn’t?**
+
+    ```
+    Using pass by reference lets you modify the contents of the actual parameters
+    whereas when passing by value you create copies of that actual parameter.
+    ```
+
+4. **Can a function call be used as an actual parameter?**
+
+    ```
+    Yes, a function call can be used as an actual parameter if it has the
+    same return type as declared in the function signature.
+    ```
+
+5. **Do actual and formal parameters need to have the same names?**
+
+    ```
+    There is no need for actual and formal parameters to have same name.
+    But I think it is a good style to make them same.
+    ```
+
+---
