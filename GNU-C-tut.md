@@ -541,7 +541,7 @@
     ```
     You can define new functions with the same names as standard library
     when you don't include the header files, if you do include the header
-    files they you can't redefine the functions with the same names as
+    files then you can't redefine the functions with the same names as
     standard library functions.
     ```
 
@@ -565,4 +565,42 @@
 
 ---
 
+## Chapter-14
 
+1. **Declare an array of type double, measuring 4 by 5 elements.**
+
+    ```
+    double my_double_array[5] = {4.0, 4.0, 4.0, 4.0, 4.0};
+    ```
+
+2. **How do you pass an array as a parameter?**
+
+    ```
+    as a pointer or using the normal array declaration
+
+    void fun(int *arr);
+    
+    void fun(int arr[]);
+    ```
+
+3. **When an array parameter is received by a function, does C allocate space for a local variable and copy the whole array to the new location?**
+
+    ```
+    No since we are passing a pointer we are passing the array by
+    reference so no copy of the whole array will be created
+    ```
+
+4. **What does it mean to say that one dimension of an array “varies fastest”?**
+
+    ```
+    In writing nested for loops inner variable changes fast than the outer
+    this is what we mean when one dimension of an arry varies fastest
+    ```
+
+5. **Which dimension of an array varies fastest, the first or the last?**
+
+    ```
+    The innermost i.e the last one
+    ```
+
+---
