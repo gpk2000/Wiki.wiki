@@ -516,7 +516,7 @@
 3. **A macro is always a number. True or false?**
 
     ```
-    No, a macro can be a string or a float or an integer.
+    No, a macro can be a string or a float or an integer etc...
     ```
 
 ---
