@@ -1,4 +1,4 @@
-# Linux Fixes I found on the Internet
+# Fixes I found on the Internet
 
 ## Wifi drivers in kernel 4.19.x
 
