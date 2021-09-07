@@ -521,3 +521,48 @@
 
 ---
 
+## Chapter-13
+
+1. **How do you incorporate a library file into a C program?**
+
+    ```
+    We use the #include preprocessor command to include a library
+    file, and then use -l option on the command line if needed
+    ```
+
+2. **Name the most commonly used library file in C.**
+
+    ```
+    The most commonly used library in C is glibc
+    ```
+
+3. **Is it possible to define new functions with the same names as standard library functions?**
+
+    ```
+    You can define new functions with the same names as standard library
+    when you don't include the header files, if you do include the header
+    files they you can't redefine the functions with the same names as
+    standard library functions.
+    ```
+
+4. **What type of data is returned from mathematical functions?**
+
+    ```
+    double or long float
+    ```
+
+5. **True or false? All mathematical calculations are performed using doubles.**
+
+    ```
+    True
+    ```
+
+6. **Name five kinds of error which can occur in a mathematical function.**
+
+    ```
+    I only know one currently which is division by zero
+    ```
+
+---
+
+
