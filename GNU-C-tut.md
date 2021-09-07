@@ -604,3 +604,76 @@
     ```
 
 ---
+
+## Chapter-15
+
+1. **What are the three main ways of initializing string variables?**
+
+    ```
+    char string1[] = "This is a string";
+    char *string2 = "This is a string";
+    char string3[30] = "This is a string";
+    ```
+
+2. **How would you declare an array of strings?**
+
+    ```
+    char *str_array[];
+    
+    or
+    
+    char str_array[][100] remember the last dimension should be specified
+    ```
+
+3. **What information is returned by strlen?**
+
+    ```
+    The length of the string not including the terminating character
+    ```
+
+4. **What does the function strcat do? How about strncat?**
+
+    ```
+    strcat concatenates the two string and store the result in 
+    the first string that was passed onto it
+
+    strncat does the same but has an extra parameter that only
+    concatenates n characters of the second argument
+    ```
+
+5. **Rewrite the Morse coder program more efficiently, using static strings. (See Section 10.6 [Example 15], page 60, for the original version.)**
+
+    ```c
+    #include <stdio.h>
+
+    char *morse_code[] = {
+        "-----",
+        ".----",
+        "..---",
+        "...--",
+        "....-",
+        ".....",
+        "-....",
+        "--...",
+        "---..",
+        "----."
+    };
+
+    int main()
+    {
+        int digit;
+
+        printf("Enter any digit in the range 0 to 9:\n");
+        scanf("%d", &digit);
+
+        if (digit < 0 || digit > 9) {
+            printf("Your digit was not in between 0 and 9\n");
+            return 1;
+        }
+
+        printf("%s\n", morse_code[digit]);
+        return 0;
+    }
+    ```
+
+---
