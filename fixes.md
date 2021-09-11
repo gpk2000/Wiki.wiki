@@ -20,3 +20,7 @@ sudo modprobe -r rtw_8723de
 sudo modprobe rtw_8723de
 echo "options rtl8723de ant_sel=2" | sudo tee /etc/modprobe.d/rtl8723de.conf
 ```
+
+## Weird VSCode Terminal fonts when using powerlevel10k
+
+Solution: [Here](https://github.com/romkatv/powerlevel10k/issues/671#issuecomment-621031981)
