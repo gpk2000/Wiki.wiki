@@ -26,3 +26,25 @@ echo "options rtl8723de ant_sel=2" | sudo tee /etc/modprobe.d/rtl8723de.conf
 ## Weird VSCode Terminal fonts when using powerlevel10k
 
 Solution: [Here](https://github.com/romkatv/powerlevel10k/issues/671#issuecomment-621031981)
+
+---
+
+## Screen tearing in Linux (for Intel-HD graphics)
+
+Make sure to install intel video drivers
+
+On Arch Linux based systems it is `xf86-video-intel`
+
+On Debian based systems it is `xserver-xorg-video-intel`
+
+On other distributions consult your distribution forums
+
+Add the following lines in `/etc/X11/xorg.conf.d/20-intel.conf`
+
+```
+Section "Device"
+  Identifier "Intel Graphics"
+  Driver "intel"
+  Option "TearFree" "true"
+EndSection
+```
