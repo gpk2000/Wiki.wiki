@@ -39,7 +39,7 @@ On Debian based systems it is `xserver-xorg-video-intel`
 
 On other distributions consult your distribution forums
 
-Add the following lines in `/etc/X11/xorg.conf.d/20-intel.conf`
+Add the following lines in `/etc/X11/xorg.conf.d/20-intel.conf` (create the directory and file if it doesn't exist)
 
 ```
 Section "Device"
