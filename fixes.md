@@ -48,3 +48,29 @@ Section "Device"
   Option "TearFree" "true"
 EndSection
 ```
+
+---
+
+## Enable hibernation in Arch Linux based systems
+
+**Requirements**:
+
+* Have a swap partition size at-least the size of your RAM
+
+Edit the file `/etc/mkinitcpio.conf` and add `resume` parameter in hooks as follows
+
+`HOOKS=(base udev autodetect modconf block filesystems keyboard resume fsck)`
+
+After that execute the following command `mkinitcpio -P` as root
+
+Then edit the `/etc/default/grub` file and add the following 
+
+`GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 resume=/dev/sdaX"` 
+
+Where `/dev/sdaX` is your swap partition (in case you don't know, you can know it from the output of lsblk)
+
+Rebuild the grub config by executing the command `grub-mkconfig -o /boot/grub/grub.cfg` as root.
+
+Hibernation should work from the next reboot on wards.
+
+---
